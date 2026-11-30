@@ -158,7 +158,7 @@ EOH
       }
 
       resources {
-        memory = 1500
+        memory = 2000
         cpu    = 2000
       }
 
